@@ -1,0 +1,1 @@
+import{r as a}from"./PieStage-DaPMv_Sa.js";import{aR as e}from"./RechartsWrapper-DIG0kIre.js";import{C as o}from"./CartesianChart-C0c_EELE.js";var i=["axis","item"],m=a.forwardRef((r,t)=>a.createElement(o,{chartName:"BarChart",defaultTooltipEventType:"axis",validateTooltipEventTypes:i,tooltipPayloadSearcher:e,categoricalChartProps:r,ref:t}));export{m as B};
