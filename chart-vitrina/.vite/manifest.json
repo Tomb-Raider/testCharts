@@ -17,8 +17,8 @@
       "_RechartsWrapper-BwHuY1WJ.js"
     ]
   },
-  "_ApiReference-W4udwIV8.js": {
-    "file": "assets/ApiReference-W4udwIV8.js",
+  "_ApiReference-CboPNP41.js": {
+    "file": "assets/ApiReference-CboPNP41.js",
     "name": "ApiReference",
     "imports": [
       "_sdds_finai_default.module-ppkJDpqM.js",
@@ -477,7 +477,7 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-CnlGavn0.js",
+    "file": "assets/index-2isRGf_O.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -753,13 +753,13 @@
     ]
   },
   "src/Capabilities.tsx": {
-    "file": "assets/Capabilities-DNeqLWxB.js",
+    "file": "assets/Capabilities-BjjlPk5e.js",
     "name": "Capabilities",
     "src": "src/Capabilities.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_sdds_finai_default.module-ppkJDpqM.js",
-      "_ApiReference-W4udwIV8.js",
+      "_ApiReference-CboPNP41.js",
       "index.html",
       "_modulepreload-polyfill-B5Qt9EMX.js"
     ]
@@ -798,14 +798,14 @@
     ]
   },
   "src/NativeEditor.tsx": {
-    "file": "assets/NativeEditor-CJRxklYk.js",
+    "file": "assets/NativeEditor-CNDiO8mP.js",
     "name": "NativeEditor",
     "src": "src/NativeEditor.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_sdds_finai_default.module-ppkJDpqM.js",
       "index.html",
-      "_ApiReference-W4udwIV8.js",
+      "_ApiReference-CboPNP41.js",
       "_RechartsWrapper-BwHuY1WJ.js",
       "_CartesianGrid-CdULR5mI.js",
       "_RadarChart-Cvdxw5C_.js",
@@ -842,7 +842,7 @@
     ]
   },
   "src/Showcase.tsx": {
-    "file": "assets/Showcase-DhvYByVT.js",
+    "file": "assets/Showcase-D5xrs4nr.js",
     "name": "Showcase",
     "src": "src/Showcase.tsx",
     "isDynamicEntry": true,
