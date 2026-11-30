@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><script>
+const q = new URLSearchParams(location.search);
+localStorage.setItem('chart-area:variants', JSON.stringify({ theme: q.get('t') || 'light', data: q.get('d') || 'ok', curve: q.get('c') || 'smooth', stroke: 2, fill: 0.5, glow: 0.35 }));
+location.replace('area.html?motion=0');
+</script>
