@@ -1,1 +1,0 @@
-import{r as a}from"./sdds_finai_default.module-61mom1IN.js";import{aQ as e}from"./RechartsWrapper-CbX7dTb8.js";import{C as o}from"./CartesianChart-Cbd4iKfM.js";var i=["axis","item"],m=a.forwardRef((r,t)=>a.createElement(o,{chartName:"BarChart",defaultTooltipEventType:"axis",validateTooltipEventTypes:i,tooltipPayloadSearcher:e,categoricalChartProps:r,ref:t}));export{m as B};
