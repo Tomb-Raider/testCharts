@@ -17,8 +17,8 @@
       "_RechartsWrapper-BxC6XLQc.js"
     ]
   },
-  "_ApiReference-CxNVJCMF.js": {
-    "file": "assets/ApiReference-CxNVJCMF.js",
+  "_ApiReference-BetvFpOq.js": {
+    "file": "assets/ApiReference-BetvFpOq.js",
     "name": "ApiReference",
     "imports": [
       "_theme-P3qo_61Z.js",
@@ -440,7 +440,7 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-aFBviIy8.js",
+    "file": "assets/index-D93kUeqd.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -772,13 +772,13 @@
     ]
   },
   "src/Capabilities.tsx": {
-    "file": "assets/Capabilities-BQGuEU6r.js",
+    "file": "assets/Capabilities-Cg9nDG3F.js",
     "name": "Capabilities",
     "src": "src/Capabilities.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-P3qo_61Z.js",
-      "_ApiReference-CxNVJCMF.js",
+      "_ApiReference-BetvFpOq.js",
       "_catalog-DDLsmMD4.js",
       "index.html"
     ]
@@ -817,14 +817,14 @@
     ]
   },
   "src/NativeEditor.tsx": {
-    "file": "assets/NativeEditor-JVMl4Ivn.js",
+    "file": "assets/NativeEditor-BzhYX8Gq.js",
     "name": "NativeEditor",
     "src": "src/NativeEditor.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-P3qo_61Z.js",
       "index.html",
-      "_ApiReference-CxNVJCMF.js",
+      "_ApiReference-BetvFpOq.js",
       "_RechartsWrapper-BxC6XLQc.js",
       "_CartesianGrid-B3rRDLR5.js",
       "_RadarChart-IbO0Ea7o.js",
