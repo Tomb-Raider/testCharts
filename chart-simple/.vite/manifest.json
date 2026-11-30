@@ -17,8 +17,8 @@
       "_RechartsWrapper-B-vxDP6j.js"
     ]
   },
-  "_ApiReference-BuJNt-aQ.js": {
-    "file": "assets/ApiReference-BuJNt-aQ.js",
+  "_ApiReference-C6zNmDl7.js": {
+    "file": "assets/ApiReference-C6zNmDl7.js",
     "name": "ApiReference",
     "imports": [
       "_theme-Cj1lxAxB.js",
@@ -294,8 +294,8 @@
       "_RechartsWrapper-B-vxDP6j.js"
     ]
   },
-  "_catalog-D4-xLm4Z.js": {
-    "file": "assets/catalog-D4-xLm4Z.js",
+  "_catalog-CV2Swi4Y.js": {
+    "file": "assets/catalog-CV2Swi4Y.js",
     "name": "catalog",
     "imports": [
       "_theme-Cj1lxAxB.js"
@@ -410,14 +410,14 @@
     ]
   },
   "bars.html": {
-    "file": "assets/bars-VCKWKE57.js",
+    "file": "assets/bars-CA71zIBO.js",
     "name": "bars",
     "src": "bars.html",
     "isEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
       "lib/bar.js",
-      "_catalog-D4-xLm4Z.js",
+      "_catalog-CV2Swi4Y.js",
       "_format-BKlReDGV.js",
       "_shared-BRJP5Jdt.js",
       "_RechartsWrapper-B-vxDP6j.js",
@@ -440,13 +440,13 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-C6YVGYQE.js",
+    "file": "assets/index-DPYPGmb0.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
-      "_catalog-D4-xLm4Z.js"
+      "_catalog-CV2Swi4Y.js"
     ],
     "dynamicImports": [
       "src/NativeEditor.tsx",
@@ -772,14 +772,14 @@
     ]
   },
   "src/Capabilities.tsx": {
-    "file": "assets/Capabilities-D3F-TwJ0.js",
+    "file": "assets/Capabilities-BBTjb09T.js",
     "name": "Capabilities",
     "src": "src/Capabilities.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
-      "_ApiReference-BuJNt-aQ.js",
-      "_catalog-D4-xLm4Z.js",
+      "_ApiReference-C6zNmDl7.js",
+      "_catalog-CV2Swi4Y.js",
       "index.html"
     ]
   },
@@ -817,14 +817,14 @@
     ]
   },
   "src/NativeEditor.tsx": {
-    "file": "assets/NativeEditor-D_qrz9UN.js",
+    "file": "assets/NativeEditor-C0nC4Phr.js",
     "name": "NativeEditor",
     "src": "src/NativeEditor.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
       "index.html",
-      "_ApiReference-BuJNt-aQ.js",
+      "_ApiReference-C6zNmDl7.js",
       "_RechartsWrapper-B-vxDP6j.js",
       "_CartesianGrid-Bf3DXKCP.js",
       "_RadarChart-dbOg3bwB.js",
@@ -845,7 +845,7 @@
       "_Area-CkHe08qr.js",
       "_AreaChart-duNAdgfu.js",
       "_LineChart-So3ppsEc.js",
-      "_catalog-D4-xLm4Z.js",
+      "_catalog-CV2Swi4Y.js",
       "_Polygon-BlqxU3xU.js",
       "_ActivePoints-CnrTQhnX.js",
       "_Dot-BW9QEiRu.js",
@@ -861,13 +861,13 @@
     ]
   },
   "src/Showcase.tsx": {
-    "file": "assets/Showcase-B9HNYiLi.js",
+    "file": "assets/Showcase-DpJ7Wx9h.js",
     "name": "Showcase",
     "src": "src/Showcase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
-      "_catalog-D4-xLm4Z.js"
+      "_catalog-CV2Swi4Y.js"
     ]
   }
 }
