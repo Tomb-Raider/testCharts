@@ -1,0 +1,1 @@
+import{r as a}from"./PieStage-zfKh5-5i.js";import{aO as e}from"./RechartsWrapper-CHdmpAFi.js";import{C as o}from"./CartesianChart-I65St8z5.js";var i=["axis","item"],m=a.forwardRef((r,t)=>a.createElement(o,{chartName:"BarChart",defaultTooltipEventType:"axis",validateTooltipEventTypes:i,tooltipPayloadSearcher:e,categoricalChartProps:r,ref:t}));export{m as B};
