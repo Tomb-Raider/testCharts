@@ -17,8 +17,8 @@
       "_RechartsWrapper-B-vxDP6j.js"
     ]
   },
-  "_ApiReference-Dhi34hff.js": {
-    "file": "assets/ApiReference-Dhi34hff.js",
+  "_ApiReference-BuJNt-aQ.js": {
+    "file": "assets/ApiReference-BuJNt-aQ.js",
     "name": "ApiReference",
     "imports": [
       "_theme-Cj1lxAxB.js",
@@ -294,8 +294,8 @@
       "_RechartsWrapper-B-vxDP6j.js"
     ]
   },
-  "_catalog-ByS3FDZV.js": {
-    "file": "assets/catalog-ByS3FDZV.js",
+  "_catalog-D4-xLm4Z.js": {
+    "file": "assets/catalog-D4-xLm4Z.js",
     "name": "catalog",
     "imports": [
       "_theme-Cj1lxAxB.js"
@@ -410,14 +410,14 @@
     ]
   },
   "bars.html": {
-    "file": "assets/bars-C9a5d_kb.js",
+    "file": "assets/bars-VCKWKE57.js",
     "name": "bars",
     "src": "bars.html",
     "isEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
       "lib/bar.js",
-      "_catalog-ByS3FDZV.js",
+      "_catalog-D4-xLm4Z.js",
       "_format-BKlReDGV.js",
       "_shared-BRJP5Jdt.js",
       "_RechartsWrapper-B-vxDP6j.js",
@@ -440,13 +440,13 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-BHPnx8Zu.js",
+    "file": "assets/index-C6YVGYQE.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
-      "_catalog-ByS3FDZV.js"
+      "_catalog-D4-xLm4Z.js"
     ],
     "dynamicImports": [
       "src/NativeEditor.tsx",
@@ -555,7 +555,7 @@
     ]
   },
   "lib/line.js": {
-    "file": "assets/line-BBD_S9xu.js",
+    "file": "assets/line-CWVQnqvC.js",
     "name": "line",
     "src": "lib/line.js",
     "isDynamicEntry": true,
@@ -686,7 +686,7 @@
     ]
   },
   "line.html": {
-    "file": "assets/line-DYqXFI-i.js",
+    "file": "assets/line-D7Oj4aIz.js",
     "name": "line",
     "src": "line.html",
     "isEntry": true,
@@ -772,14 +772,14 @@
     ]
   },
   "src/Capabilities.tsx": {
-    "file": "assets/Capabilities-miJQRgVh.js",
+    "file": "assets/Capabilities-D3F-TwJ0.js",
     "name": "Capabilities",
     "src": "src/Capabilities.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
-      "_ApiReference-Dhi34hff.js",
-      "_catalog-ByS3FDZV.js",
+      "_ApiReference-BuJNt-aQ.js",
+      "_catalog-D4-xLm4Z.js",
       "index.html"
     ]
   },
@@ -817,14 +817,14 @@
     ]
   },
   "src/NativeEditor.tsx": {
-    "file": "assets/NativeEditor-br1MrtGv.js",
+    "file": "assets/NativeEditor-D_qrz9UN.js",
     "name": "NativeEditor",
     "src": "src/NativeEditor.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
       "index.html",
-      "_ApiReference-Dhi34hff.js",
+      "_ApiReference-BuJNt-aQ.js",
       "_RechartsWrapper-B-vxDP6j.js",
       "_CartesianGrid-Bf3DXKCP.js",
       "_RadarChart-dbOg3bwB.js",
@@ -845,7 +845,7 @@
       "_Area-CkHe08qr.js",
       "_AreaChart-duNAdgfu.js",
       "_LineChart-So3ppsEc.js",
-      "_catalog-ByS3FDZV.js",
+      "_catalog-D4-xLm4Z.js",
       "_Polygon-BlqxU3xU.js",
       "_ActivePoints-CnrTQhnX.js",
       "_Dot-BW9QEiRu.js",
@@ -861,13 +861,13 @@
     ]
   },
   "src/Showcase.tsx": {
-    "file": "assets/Showcase-bXA6-eOF.js",
+    "file": "assets/Showcase-B9HNYiLi.js",
     "name": "Showcase",
     "src": "src/Showcase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_theme-Cj1lxAxB.js",
-      "_catalog-ByS3FDZV.js"
+      "_catalog-D4-xLm4Z.js"
     ]
   }
 }
