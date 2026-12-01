@@ -1,0 +1,1 @@
+const e=[...document.querySelectorAll("a[data-template-route]")],o=e.find(t=>t.dataset.templateRoute===window.location.hash)??e[0];if(o){const t=new URL(o.href);t.search=window.location.search,window.location.replace(t)}
