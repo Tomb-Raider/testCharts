@@ -1,0 +1,1 @@
+import{r as a}from"./CompositionRingCard-CA0V04gv.js";import{aQ as t}from"./RechartsWrapper-s0UDGM91.js";import{C as o}from"./CartesianChart-jzEKr5lF.js";var p=["axis"],m=a.forwardRef((r,e)=>a.createElement(o,{chartName:"AreaChart",defaultTooltipEventType:"axis",validateTooltipEventTypes:p,tooltipPayloadSearcher:t,categoricalChartProps:r,ref:e}));export{m as A};

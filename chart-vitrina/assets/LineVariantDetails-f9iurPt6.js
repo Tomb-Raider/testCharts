@@ -1,0 +1,24 @@
+import{r as f,j as e}from"./CompositionRingCard-CA0V04gv.js";import{e as g,g as v,l as b}from"./appearance-DOHfyesy.js";import{P as C,T as F,a as n,b as m,c as S}from"./PlanTemplateDetails-vkw-H_Ua.js";import T from"./LineVariantPreview-zNV4-503.js";import{u as w,e as z}from"./index-KAx5rXeL.js";import"./line-BPBQnxjV.js";import"./line-YM6h8-Pl.js";import"./shared-DrjoWqtZ.js";import"./format-4mz_39qM.js";import"./RechartsWrapper-s0UDGM91.js";import"./CartesianGrid-CmzZhEcO.js";import"./CategoricalChart-PYnaUCJ4.js";import"./ComposedChart-ErdWHOk7.js";import"./ActivePoints-Bd4rfzKP.js";import"./Dot-C1Gc2BwT.js";import"./YAxis-BbUZbsX_.js";import"./SetGraphicalItem-BGz1EkGG.js";import"./getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js";import"./ActiveShapeUtils-Bi6NSPty.js";import"./useEffectiveDataKey-C9fBcB7W.js";import"./CartesianChart-jzEKr5lF.js";import"./LineChart-CrpjgHkw.js";import"./ReferenceLine-Cl2qDbDD.js";import"./Area-BMtmNf5N.js";import"./demo-data-CMBV7UI4.js";import"./modulepreload-polyfill-B5Qt9EMX.js";import"./catalog-Djbr9Rba.js";const k=`import { ForecastCard, type ForecastData } from './ForecastCard';
+
+export const providedForecastData = {
+  title: 'Обращения поддержки',
+  year: 2027,
+  unit: 'шт.',
+  currentMonth: 8,
+  forecastMode: 'provided',
+  periods: [
+    { month: 5, actual: 68, plan: 70 },
+    { month: 6, actual: 74, plan: 72 },
+    { month: 7, actual: 81, plan: 84 },
+    { month: 8, actual: 92, plan: 90 },
+    { month: 9, forecast: 97, plan: 95 },
+    { month: 10, plan: 100 },
+    { month: 11, forecast: 108, plan: 0 },
+    { month: 12, forecast: 113, plan: 115 },
+  ],
+} satisfies ForecastData;
+
+export default function SupportForecast() {
+  return <ForecastCard data={providedForecastData} size="m" theme="light" />;
+}
+`,h=k.replace("'./ForecastCard'","'./src/forecast/ForecastCard'").trim();function y(){const[a,r]=f.useState("");async function i(){try{await navigator.clipboard.writeText(h),r("Код скопирован")}catch{r("Буфер обмена недоступен. Выделите и скопируйте код вручную.")}}return e.jsxs("section",{className:"template-size-section forecast-usage","aria-labelledby":"forecast-usage-heading",children:[e.jsx("h2",{id:"forecast-usage-heading",children:"Пример с внешним прогнозом"}),e.jsxs("p",{children:["В ",e.jsx("code",{children:"periods"})," укажите номер месяца от 1 до 12 и план ",e.jsx("code",{children:"plan"}),". Карточка показывает факт ",e.jsx("code",{children:"actual"})," до месяца ",e.jsx("code",{children:"currentMonth"})," включительно, а прогноз ",e.jsx("code",{children:"forecast"})," — за последующие месяцы."]}),e.jsxs("p",{children:["Для готовых прогнозов укажите ",e.jsx("code",{children:"forecastMode: 'provided'"}),". Здесь октябрьский прогноз пропущен, а ноябрьский план равен нулю. Если опустить ",e.jsx("code",{children:"forecastMode"})," или выбрать"," ",e.jsx("code",{children:"'trend'"}),", карточка рассчитает прогноз по факту за последние шесть месяцев, включая текущий. Для расчёта нужен факт за текущий месяц и хотя бы за один месяц в этом интервале."]}),e.jsxs("div",{className:"forecast-usage-actions",children:[e.jsx("button",{type:"button",className:"template-detail-reset",onClick:i,children:"Скопировать TSX"}),e.jsx("span",{role:"status",children:a})]}),e.jsx("pre",{className:"forecast-usage-code",tabIndex:0,"aria-label":"Пример TSX",children:e.jsx("code",{children:h})})]})}const D=[[10,"Ноябрь"],[7,"Август"]],L=[["smooth","Плавная"],["straight","Ломаная"]],M=[["quarters","Кварталы"],["skip","С интервалом"]],x=a=>Math.round(a*100)+"%";function re({kind:a,theme:r}){const{id:i,intro:u}=g[a],{sample:{dataset:l,look:s},setSample:c}=w(a),j=v(a),o=(t,p)=>{c(d=>({...d,look:{...d.look,[t]:p}}))};return e.jsxs(C,{className:"template-detail lv"+(r==="dark"?" dark":""),intro:u,controls:e.jsxs(e.Fragment,{children:[e.jsx(n,{label:"Данные",value:l,options:j,onChange:t=>c(p=>({...p,dataset:t}))}),(a==="change"||a==="forecast"&&l!=="provided")&&e.jsx(n,{label:"Сейчас",value:s.now,options:D,onChange:t=>o("now",t)}),e.jsx(n,{label:"Линия",value:s.curve,options:L,onChange:t=>o("curve",t)}),e.jsx(n,{label:"Когда месяцы не помещаются",value:s.ticks,options:M,onChange:t=>o("ticks",t)}),e.jsx(m,{label:"Толщина линии",value:s.stroke,min:1.5,max:4,step:.5,format:t=>t.toLocaleString("ru-RU")+" px",onChange:t=>o("stroke",t)}),a!=="ends"&&e.jsxs(e.Fragment,{children:[e.jsx(m,{label:"Заливка",value:s.fill,min:0,max:.3,step:.05,format:x,onChange:t=>o("fill",t)}),e.jsx(m,{label:"Свечение",value:s.glow,min:0,max:1,step:.05,format:x,onChange:t=>o("glow",t)})]}),e.jsx(S,{onReset:()=>c(t=>({...z,size:t.size}))})]}),children:[e.jsx("section",{className:"template-size-section","aria-label":"Размеры шаблона","data-variant":i,children:e.jsx(F,{sizes:b,render:t=>e.jsx(T,{kind:a,look:{...s,theme:r},dataset:l,size:t})})}),a==="forecast"&&e.jsx(y,{})]})}export{re as default};

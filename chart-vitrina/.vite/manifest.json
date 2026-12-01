@@ -1,432 +1,370 @@
 {
-  "_ActivePoints-C1F9j0Ii.js": {
-    "file": "assets/ActivePoints-C1F9j0Ii.js",
+  "_ActivePoints-Bd4rfzKP.js": {
+    "file": "assets/ActivePoints-Bd4rfzKP.js",
     "name": "ActivePoints",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_Dot-BnWsrwp_.js",
-      "_CategoricalChart-CiPbw892.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_Dot-C1Gc2BwT.js",
+      "_CategoricalChart-PYnaUCJ4.js"
     ]
   },
-  "_ActiveShapeUtils-C-O5kgOy.js": {
-    "file": "assets/ActiveShapeUtils-C-O5kgOy.js",
+  "_ActiveShapeUtils-Bi6NSPty.js": {
+    "file": "assets/ActiveShapeUtils-Bi6NSPty.js",
     "name": "ActiveShapeUtils",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_ApiReference-Uf39lai3.js": {
-    "file": "assets/ApiReference-Uf39lai3.js",
+  "_ApiReference-D9PsfaSF.js": {
+    "file": "assets/ApiReference-D9PsfaSF.js",
     "name": "ApiReference",
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
       "index.html"
     ]
   },
-  "_Area-CNX1PkZX.js": {
-    "file": "assets/Area-CNX1PkZX.js",
+  "_Area-BMtmNf5N.js": {
+    "file": "assets/Area-BMtmNf5N.js",
     "name": "Area",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_useEffectiveDataKey-DBwwR7XP.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js"
     ]
   },
-  "_AreaChart-zIAGHfq9.js": {
-    "file": "assets/AreaChart-zIAGHfq9.js",
+  "_AreaChart-52AfDswT.js": {
+    "file": "assets/AreaChart-52AfDswT.js",
     "name": "AreaChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
-  "_Bar-DUwUwQL0.js": {
-    "file": "assets/Bar-DUwUwQL0.js",
+  "_Bar-DXzznK0t.js": {
+    "file": "assets/Bar-DXzznK0t.js",
     "name": "Bar",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_YAxis-faDihpxi.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_YAxis-BbUZbsX_.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js"
     ]
   },
-  "_BarChart-CBK_mcS4.js": {
-    "file": "assets/BarChart-CBK_mcS4.js",
+  "_BarChart-XMmZjp0i.js": {
+    "file": "assets/BarChart-XMmZjp0i.js",
     "name": "BarChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
-  "_CartesianChart-Cxj7aRUz.js": {
-    "file": "assets/CartesianChart-Cxj7aRUz.js",
+  "_CartesianChart-jzEKr5lF.js": {
+    "file": "assets/CartesianChart-jzEKr5lF.js",
     "name": "CartesianChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CategoricalChart-CiPbw892.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CategoricalChart-PYnaUCJ4.js"
     ]
   },
-  "_CartesianGrid-BkmRAyI9.js": {
-    "file": "assets/CartesianGrid-BkmRAyI9.js",
+  "_CartesianGrid-CmzZhEcO.js": {
+    "file": "assets/CartesianGrid-CmzZhEcO.js",
     "name": "CartesianGrid",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_CategoricalChart-CiPbw892.js": {
-    "file": "assets/CategoricalChart-CiPbw892.js",
+  "_CategoricalChart-PYnaUCJ4.js": {
+    "file": "assets/CategoricalChart-PYnaUCJ4.js",
     "name": "CategoricalChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_ComposedChart-DeIhChkn.js": {
-    "file": "assets/ComposedChart-DeIhChkn.js",
+  "_ComposedChart-ErdWHOk7.js": {
+    "file": "assets/ComposedChart-ErdWHOk7.js",
     "name": "ComposedChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_YAxis-faDihpxi.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
-  "_Dot-BnWsrwp_.js": {
-    "file": "assets/Dot-BnWsrwp_.js",
+  "_CompositionRingCard-BduJACO6.css": {
+    "file": "assets/CompositionRingCard-BduJACO6.css",
+    "src": "_CompositionRingCard-BduJACO6.css"
+  },
+  "_CompositionRingCard-CA0V04gv.js": {
+    "file": "assets/CompositionRingCard-CA0V04gv.js",
+    "name": "CompositionRingCard",
+    "isDynamicEntry": true,
+    "dynamicImports": [
+      "lib/pie.js"
+    ],
+    "css": [
+      "assets/CompositionRingCard-BduJACO6.css"
+    ]
+  },
+  "_Dot-C1Gc2BwT.js": {
+    "file": "assets/Dot-C1Gc2BwT.js",
     "name": "Dot",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_FunnelChart-BjpuyTt4.js": {
-    "file": "assets/FunnelChart-BjpuyTt4.js",
+  "_FunnelChart-B8hyxgM9.js": {
+    "file": "assets/FunnelChart-B8hyxgM9.js",
     "name": "FunnelChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_omit-Bc_iph9B.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_omit-B6c4J6bf.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
-  "_LineChart-CYDDSv96.js": {
-    "file": "assets/LineChart-CYDDSv96.js",
+  "_KpiPreview-C_DUAtoe.js": {
+    "file": "assets/KpiPreview-C_DUAtoe.js",
+    "name": "KpiPreview",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_kpi-BBkNRRD1.js",
+      "_demo-data-YduZNUAI.js",
+      "index.html"
+    ],
+    "css": [
+      "assets/KpiPreview-jvhQXQsU.css"
+    ]
+  },
+  "_KpiPreview-jvhQXQsU.css": {
+    "file": "assets/KpiPreview-jvhQXQsU.css",
+    "src": "_KpiPreview-jvhQXQsU.css"
+  },
+  "_LineChart-CrpjgHkw.js": {
+    "file": "assets/LineChart-CrpjgHkw.js",
     "name": "LineChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
-  "_PieChart-oaJbIN7Z.js": {
-    "file": "assets/PieChart-oaJbIN7Z.js",
+  "_PieChart-DPWZJx9Z.js": {
+    "file": "assets/PieChart-DPWZJx9Z.js",
     "name": "PieChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_PolarChart-a00Bdp4u.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_PolarChart-Cg6JcDLU.js"
     ]
   },
-  "_PolarAngleAxis-R3X8H8lA.js": {
-    "file": "assets/PolarAngleAxis-R3X8H8lA.js",
+  "_PlanTemplateDetails-vkw-H_Ua.js": {
+    "file": "assets/PlanTemplateDetails-vkw-H_Ua.js",
+    "name": "PlanTemplateDetails",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js"
+    ]
+  },
+  "_PolarAngleAxis-qVcKO1Lw.js": {
+    "file": "assets/PolarAngleAxis-qVcKO1Lw.js",
     "name": "PolarAngleAxis",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_Dot-BnWsrwp_.js",
-      "_Polygon-BWDWskZz.js",
-      "_PolarChart-a00Bdp4u.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_Dot-C1Gc2BwT.js",
+      "_Polygon-kUlJyLxg.js",
+      "_PolarChart-Cg6JcDLU.js"
     ]
   },
-  "_PolarChart-a00Bdp4u.js": {
-    "file": "assets/PolarChart-a00Bdp4u.js",
+  "_PolarChart-Cg6JcDLU.js": {
+    "file": "assets/PolarChart-Cg6JcDLU.js",
     "name": "PolarChart",
     "imports": [
-      "_RechartsWrapper-BQ93yWTp.js",
-      "index.html",
-      "_CategoricalChart-CiPbw892.js"
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CompositionRingCard-CA0V04gv.js",
+      "_CategoricalChart-PYnaUCJ4.js"
     ]
   },
-  "_Polygon-BWDWskZz.js": {
-    "file": "assets/Polygon-BWDWskZz.js",
+  "_Polygon-kUlJyLxg.js": {
+    "file": "assets/Polygon-kUlJyLxg.js",
     "name": "Polygon",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_RadarChart-BeJsZci6.js": {
-    "file": "assets/RadarChart-BeJsZci6.js",
+  "_RadarChart-DhDe73IJ.js": {
+    "file": "assets/RadarChart-DhDe73IJ.js",
     "name": "RadarChart",
     "imports": [
-      "_RechartsWrapper-BQ93yWTp.js",
-      "index.html",
-      "_PolarAngleAxis-R3X8H8lA.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_Polygon-BWDWskZz.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_PolarChart-a00Bdp4u.js"
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CompositionRingCard-CA0V04gv.js",
+      "_PolarAngleAxis-qVcKO1Lw.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_Polygon-kUlJyLxg.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_PolarChart-Cg6JcDLU.js"
     ]
   },
-  "_RadialBarChart-iFNArK7p.js": {
-    "file": "assets/RadialBarChart-iFNArK7p.js",
+  "_RadialBarChart-CNSsbLw4.js": {
+    "file": "assets/RadialBarChart-CNSsbLw4.js",
     "name": "RadialBarChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_PolarAngleAxis-R3X8H8lA.js",
-      "_PolarChart-a00Bdp4u.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_PolarAngleAxis-qVcKO1Lw.js",
+      "_PolarChart-Cg6JcDLU.js"
     ]
   },
-  "_RechartsWrapper-BQ93yWTp.js": {
-    "file": "assets/RechartsWrapper-BQ93yWTp.js",
+  "_RechartsWrapper-s0UDGM91.js": {
+    "file": "assets/RechartsWrapper-s0UDGM91.js",
     "name": "RechartsWrapper",
     "imports": [
-      "index.html"
+      "_CompositionRingCard-CA0V04gv.js"
     ]
   },
-  "_ReferenceDot-DqTrc6Mi.js": {
-    "file": "assets/ReferenceDot-DqTrc6Mi.js",
+  "_ReferenceDot-kM7NWsbU.js": {
+    "file": "assets/ReferenceDot-kM7NWsbU.js",
     "name": "ReferenceDot",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_Dot-BnWsrwp_.js",
-      "_ReferenceLine-COEmvoQW.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_Dot-C1Gc2BwT.js",
+      "_ReferenceLine-Cl2qDbDD.js"
     ]
   },
-  "_ReferenceLine-COEmvoQW.js": {
-    "file": "assets/ReferenceLine-COEmvoQW.js",
+  "_ReferenceLine-Cl2qDbDD.js": {
+    "file": "assets/ReferenceLine-Cl2qDbDD.js",
     "name": "ReferenceLine",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_ScatterChart-BnhpDdqO.js": {
-    "file": "assets/ScatterChart-BnhpDdqO.js",
+  "_ScatterChart-CSbP7xtF.js": {
+    "file": "assets/ScatterChart-CSbP7xtF.js",
     "name": "ScatterChart",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_YAxis-faDihpxi.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
-  "_SetGraphicalItem-X0n6bP5H.js": {
-    "file": "assets/SetGraphicalItem-X0n6bP5H.js",
+  "_SetGraphicalItem-BGz1EkGG.js": {
+    "file": "assets/SetGraphicalItem-BGz1EkGG.js",
     "name": "SetGraphicalItem",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_Treemap-DVhjUq5k.js": {
-    "file": "assets/Treemap-DVhjUq5k.js",
+  "_Treemap-Bq6g52ZU.js": {
+    "file": "assets/Treemap-Bq6g52ZU.js",
     "name": "Treemap",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_Polygon-BWDWskZz.js",
-      "_omit-Bc_iph9B.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_Polygon-kUlJyLxg.js",
+      "_omit-B6c4J6bf.js"
     ]
   },
-  "_YAxis-faDihpxi.js": {
-    "file": "assets/YAxis-faDihpxi.js",
+  "_TrendPairCard-DIj-c4GE.css": {
+    "file": "assets/TrendPairCard-DIj-c4GE.css",
+    "src": "_TrendPairCard-DIj-c4GE.css"
+  },
+  "_TrendPairCard-Ln1atrap.js": {
+    "file": "assets/TrendPairCard-Ln1atrap.js",
+    "name": "TrendPairCard",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "lib/line.js",
+      "_format-4mz_39qM.js"
+    ],
+    "css": [
+      "assets/TrendPairCard-DIj-c4GE.css"
+    ]
+  },
+  "_YAxis-BbUZbsX_.js": {
+    "file": "assets/YAxis-BbUZbsX_.js",
     "name": "YAxis",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_ZAxis-COZRUkqo.js": {
-    "file": "assets/ZAxis-COZRUkqo.js",
+  "_ZAxis-gBYbFbfG.js": {
+    "file": "assets/ZAxis-gBYbFbfG.js",
     "name": "ZAxis",
     "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
     ]
   },
-  "_area-BQ0wVuOB.js": {
-    "file": "assets/area-BQ0wVuOB.js",
-    "name": "area",
+  "_appearance-DOHfyesy.js": {
+    "file": "assets/appearance-DOHfyesy.js",
+    "name": "appearance",
     "imports": [
-      "index.html",
-      "lib/area.js",
-      "_format-BKlReDGV.js"
-    ],
-    "css": [
-      "assets/area-bkZJHPGL.css"
+      "_CompositionRingCard-CA0V04gv.js"
     ]
   },
-  "_area-bkZJHPGL.css": {
-    "file": "assets/area-bkZJHPGL.css",
-    "src": "_area-bkZJHPGL.css"
+  "_area-Bd2WOpG1.css": {
+    "file": "assets/area-Bd2WOpG1.css",
+    "src": "_area-Bd2WOpG1.css"
   },
-  "_composition-ZtA0pGb5.js": {
-    "file": "assets/composition-ZtA0pGb5.js",
-    "name": "composition"
-  },
-  "_focus-BH2X9vJj.js": {
-    "file": "assets/focus-BH2X9vJj.js",
-    "name": "focus",
+  "_catalog-Djbr9Rba.js": {
+    "file": "assets/catalog-Djbr9Rba.js",
+    "name": "catalog",
     "imports": [
-      "index.html",
-      "lib/bar.js",
-      "_format-BKlReDGV.js",
-      "_shared-CZ5c56Ri.js"
-    ]
-  },
-  "_format-BKlReDGV.js": {
-    "file": "assets/format-BKlReDGV.js",
-    "name": "format"
-  },
-  "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js": {
-    "file": "assets/getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-    "name": "getRadiusAndStrokeWidthFromDot",
-    "imports": [
-      "_RechartsWrapper-BQ93yWTp.js"
-    ]
-  },
-  "_getZIndexFromUnknown-Dg2ntSer.js": {
-    "file": "assets/getZIndexFromUnknown-Dg2ntSer.js",
-    "name": "getZIndexFromUnknown",
-    "imports": [
-      "_RechartsWrapper-BQ93yWTp.js"
-    ]
-  },
-  "_legacy-template-CegnqbyR.js": {
-    "file": "assets/legacy-template-CegnqbyR.js",
-    "name": "legacy-template"
-  },
-  "_line-GU2xGHcD.js": {
-    "file": "assets/line-GU2xGHcD.js",
-    "name": "line",
-    "imports": [
-      "index.html",
-      "lib/line.js",
-      "_format-BKlReDGV.js"
-    ],
-    "css": [
-      "assets/line-eYCDKIIB.css"
-    ]
-  },
-  "_line-eYCDKIIB.css": {
-    "file": "assets/line-eYCDKIIB.css",
-    "src": "_line-eYCDKIIB.css"
-  },
-  "_modulepreload-polyfill-B5Qt9EMX.js": {
-    "file": "assets/modulepreload-polyfill-B5Qt9EMX.js",
-    "name": "modulepreload-polyfill"
-  },
-  "_omit-Bc_iph9B.js": {
-    "file": "assets/omit-Bc_iph9B.js",
-    "name": "omit",
-    "imports": [
-      "_RechartsWrapper-BQ93yWTp.js"
-    ]
-  },
-  "_shared-CZ5c56Ri.js": {
-    "file": "assets/shared-CZ5c56Ri.js",
-    "name": "shared",
-    "imports": [
-      "index.html",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js"
-    ]
-  },
-  "_shares-BJvrHgGW.js": {
-    "file": "assets/shares-BJvrHgGW.js",
-    "name": "shares",
-    "imports": [
-      "index.html",
-      "_composition-ZtA0pGb5.js",
-      "_format-BKlReDGV.js",
-      "_shared-CZ5c56Ri.js",
-      "_BarChart-CBK_mcS4.js",
-      "_YAxis-faDihpxi.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_Bar-DUwUwQL0.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_Treemap-DVhjUq5k.js"
-    ],
-    "css": [
-      "assets/shares-DJaUUTZ9.css"
-    ]
-  },
-  "_shares-DJaUUTZ9.css": {
-    "file": "assets/shares-DJaUUTZ9.css",
-    "src": "_shares-DJaUUTZ9.css"
-  },
-  "_tooltipContext-B4GqxlPV.js": {
-    "file": "assets/tooltipContext-B4GqxlPV.js",
-    "name": "tooltipContext",
-    "imports": [
-      "_RechartsWrapper-BQ93yWTp.js"
-    ]
-  },
-  "_useEffectiveDataKey-DBwwR7XP.js": {
-    "file": "assets/useEffectiveDataKey-DBwwR7XP.js",
-    "name": "useEffectiveDataKey",
-    "imports": [
-      "index.html",
-      "_RechartsWrapper-BQ93yWTp.js"
-    ]
-  },
-  "index.html": {
-    "file": "assets/index-BvhSsFZb.js",
-    "name": "index",
-    "src": "index.html",
-    "isEntry": true,
-    "imports": [
-      "_modulepreload-polyfill-B5Qt9EMX.js"
+      "_CompositionRingCard-CA0V04gv.js"
     ],
     "dynamicImports": [
       "lib/pie.js",
@@ -440,581 +378,1262 @@
       "lib/treemap.js",
       "lib/composed.js",
       "lib/radial.js",
-      "lib/funnel.js",
+      "lib/funnel.js"
+    ]
+  },
+  "_composition-BgGOLIBe.js": {
+    "file": "assets/composition-BgGOLIBe.js",
+    "name": "composition"
+  },
+  "_demo-BNTLVNne.css": {
+    "file": "assets/demo-BNTLVNne.css",
+    "src": "_demo-BNTLVNne.css"
+  },
+  "_demo-C-zRHzTF.js": {
+    "file": "assets/demo-C-zRHzTF.js",
+    "name": "demo",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_kpi-BBkNRRD1.js",
+      "_appearance-DOHfyesy.js",
+      "_line-BPBQnxjV.js",
+      "_focus-D1mJmXAD.js",
+      "_demo-data-B3PsGmIr.js",
+      "_shares-Cs4bRNcr.js",
+      "src/composition/CompositionSharesCard.tsx",
+      "_TrendPairCard-Ln1atrap.js",
+      "_demo-data-CMBV7UI4.js"
+    ],
+    "css": [
+      "assets/demo-BNTLVNne.css",
+      "assets/area-Bd2WOpG1.css"
+    ]
+  },
+  "_demo-data-B3PsGmIr.js": {
+    "file": "assets/demo-data-B3PsGmIr.js",
+    "name": "demo-data",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_focus-CqdQUknc.js",
+      "_appearance-DOHfyesy.js"
+    ]
+  },
+  "_demo-data-CMBV7UI4.js": {
+    "file": "assets/demo-data-CMBV7UI4.js",
+    "name": "demo-data"
+  },
+  "_demo-data-YduZNUAI.js": {
+    "file": "assets/demo-data-YduZNUAI.js",
+    "name": "demo-data",
+    "imports": [
+      "_kpi-BBkNRRD1.js",
+      "index.html"
+    ]
+  },
+  "_focus-CqdQUknc.js": {
+    "file": "assets/focus-CqdQUknc.js",
+    "name": "focus",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "lib/bar.js",
+      "_format-4mz_39qM.js",
+      "_shared-DrjoWqtZ.js",
+      "_RechartsWrapper-s0UDGM91.js"
+    ],
+    "css": [
+      "assets/focus-grq9bmZC.css"
+    ]
+  },
+  "_focus-D1mJmXAD.js": {
+    "file": "assets/focus-D1mJmXAD.js",
+    "name": "focus",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "lib/area.js",
+      "_format-4mz_39qM.js",
+      "_appearance-DOHfyesy.js"
+    ],
+    "css": [
+      "assets/focus-DKMkwhpV.css"
+    ]
+  },
+  "_focus-DKMkwhpV.css": {
+    "file": "assets/focus-DKMkwhpV.css",
+    "src": "_focus-DKMkwhpV.css"
+  },
+  "_focus-grq9bmZC.css": {
+    "file": "assets/focus-grq9bmZC.css",
+    "src": "_focus-grq9bmZC.css"
+  },
+  "_format-4mz_39qM.js": {
+    "file": "assets/format-4mz_39qM.js",
+    "name": "format"
+  },
+  "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js": {
+    "file": "assets/getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+    "name": "getRadiusAndStrokeWidthFromDot",
+    "imports": [
+      "_RechartsWrapper-s0UDGM91.js"
+    ]
+  },
+  "_getZIndexFromUnknown-U2OwA-dh.js": {
+    "file": "assets/getZIndexFromUnknown-U2OwA-dh.js",
+    "name": "getZIndexFromUnknown",
+    "imports": [
+      "_RechartsWrapper-s0UDGM91.js"
+    ]
+  },
+  "_kpi-BBkNRRD1.js": {
+    "file": "assets/kpi-BBkNRRD1.js",
+    "name": "kpi",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_format-4mz_39qM.js",
+      "_BarChart-XMmZjp0i.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_AreaChart-52AfDswT.js",
+      "_Area-BMtmNf5N.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ReferenceDot-kM7NWsbU.js"
+    ]
+  },
+  "_legacy-template-BUOzWn4P.js": {
+    "file": "assets/legacy-template-BUOzWn4P.js",
+    "name": "legacy-template"
+  },
+  "_line-3jOf81Yu.css": {
+    "file": "assets/line-3jOf81Yu.css",
+    "src": "_line-3jOf81Yu.css"
+  },
+  "_line-BPBQnxjV.js": {
+    "file": "assets/line-BPBQnxjV.js",
+    "name": "line",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "lib/line.js",
+      "_format-4mz_39qM.js",
+      "_appearance-DOHfyesy.js",
+      "_demo-data-CMBV7UI4.js"
+    ],
+    "css": [
+      "assets/line-3jOf81Yu.css"
+    ]
+  },
+  "_modulepreload-polyfill-B5Qt9EMX.js": {
+    "file": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+    "name": "modulepreload-polyfill"
+  },
+  "_omit-B6c4J6bf.js": {
+    "file": "assets/omit-B6c4J6bf.js",
+    "name": "omit",
+    "imports": [
+      "_RechartsWrapper-s0UDGM91.js"
+    ]
+  },
+  "_presentation-Dh2cDIVV.css": {
+    "file": "assets/presentation-Dh2cDIVV.css",
+    "src": "_presentation-Dh2cDIVV.css"
+  },
+  "_presentation-o4KwgaZc.js": {
+    "file": "assets/presentation-o4KwgaZc.js",
+    "name": "presentation",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_format-4mz_39qM.js",
+      "_composition-BgGOLIBe.js",
+      "_shared-DrjoWqtZ.js",
+      "_BarChart-XMmZjp0i.js",
+      "_YAxis-BbUZbsX_.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_Bar-DXzznK0t.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_Treemap-Bq6g52ZU.js"
+    ],
+    "css": [
+      "assets/presentation-Dh2cDIVV.css"
+    ]
+  },
+  "_sample-options-DTZ2yY_B.js": {
+    "file": "assets/sample-options-DTZ2yY_B.js",
+    "name": "sample-options",
+    "imports": [
+      "_demo-data-CMBV7UI4.js"
+    ]
+  },
+  "_shared-DrjoWqtZ.js": {
+    "file": "assets/shared-DrjoWqtZ.js",
+    "name": "shared",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js"
+    ]
+  },
+  "_shares-Cs4bRNcr.js": {
+    "file": "assets/shares-Cs4bRNcr.js",
+    "name": "shares",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_presentation-o4KwgaZc.js",
+      "_format-4mz_39qM.js",
+      "_composition-BgGOLIBe.js"
+    ],
+    "css": [
+      "assets/shares-DiRohMjq.css"
+    ]
+  },
+  "_shares-DiRohMjq.css": {
+    "file": "assets/shares-DiRohMjq.css",
+    "src": "_shares-DiRohMjq.css"
+  },
+  "_tooltipContext-BuZrBiaU.js": {
+    "file": "assets/tooltipContext-BuZrBiaU.js",
+    "name": "tooltipContext",
+    "imports": [
+      "_RechartsWrapper-s0UDGM91.js"
+    ]
+  },
+  "_useEffectiveDataKey-C9fBcB7W.js": {
+    "file": "assets/useEffectiveDataKey-C9fBcB7W.js",
+    "name": "useEffectiveDataKey",
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_RechartsWrapper-s0UDGM91.js"
+    ]
+  },
+  "bars.html": {
+    "file": "assets/bars-BHsgUN8k.js",
+    "name": "bars",
+    "src": "bars.html",
+    "isEntry": true,
+    "imports": [
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_CompositionRingCard-CA0V04gv.js",
+      "lib/bar.js",
+      "_catalog-Djbr9Rba.js",
+      "_focus-CqdQUknc.js",
+      "_format-4mz_39qM.js",
+      "_shared-DrjoWqtZ.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_YAxis-BbUZbsX_.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_BarChart-XMmZjp0i.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_ReferenceLine-Cl2qDbDD.js"
+    ],
+    "css": [
+      "assets/bars-BAD4CvT1.css"
+    ]
+  },
+  "focus.html": {
+    "file": "assets/focus-Cg8X_EFe.js",
+    "name": "focus",
+    "src": "focus.html",
+    "isEntry": true,
+    "imports": [
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_CompositionRingCard-CA0V04gv.js",
+      "_demo-C-zRHzTF.js",
+      "_kpi-BBkNRRD1.js",
+      "_format-4mz_39qM.js",
+      "_BarChart-XMmZjp0i.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_AreaChart-52AfDswT.js",
+      "_Area-BMtmNf5N.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ReferenceDot-kM7NWsbU.js",
+      "_appearance-DOHfyesy.js",
+      "_line-BPBQnxjV.js",
+      "lib/line.js",
+      "_shared-DrjoWqtZ.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_LineChart-CrpjgHkw.js",
+      "_demo-data-CMBV7UI4.js",
+      "_focus-D1mJmXAD.js",
+      "lib/area.js",
+      "_demo-data-B3PsGmIr.js",
+      "_focus-CqdQUknc.js",
+      "lib/bar.js",
+      "_shares-Cs4bRNcr.js",
+      "_presentation-o4KwgaZc.js",
+      "_composition-BgGOLIBe.js",
+      "_Treemap-Bq6g52ZU.js",
+      "_Polygon-kUlJyLxg.js",
+      "src/composition/CompositionSharesCard.tsx",
+      "_TrendPairCard-Ln1atrap.js"
+    ],
+    "css": [
+      "assets/focus-CWDvco5D.css",
+      "assets/area-Bd2WOpG1.css"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-KAx5rXeL.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_CompositionRingCard-CA0V04gv.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
+    ],
+    "dynamicImports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "src/composition/CompositionSharesCard.tsx",
       "src/NativeEditor.tsx",
       "src/Showcase.tsx",
       "src/Capabilities.tsx",
       "src/Templates.tsx",
-      "src/bars/main.tsx",
-      "src/line/main.tsx",
+      "src/trend/TrendPairDetails.tsx",
+      "src/trend/LineVariantDetails.tsx",
       "src/area/main.tsx",
+      "src/period-plan/PeriodPlanDetails.tsx",
+      "src/composition/CompositionDetails.tsx",
+      "src/composition/CompositionDetails.tsx",
       "src/shares/main.tsx",
-      "src/Cards.tsx"
+      "src/kpi/KpiDetails.tsx",
+      "src/Cards.tsx",
+      "src/focus-screen/TemplateFocus.tsx"
     ],
     "css": [
-      "assets/index-OR2gs395.css"
+      "assets/index-B-k1imp4.css"
     ]
   },
   "lib/area.js": {
-    "file": "assets/area-SH78vy2Y.js",
+    "file": "assets/area-DEpMcaeK.js",
     "name": "area",
     "src": "lib/area.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_YAxis-faDihpxi.js",
-      "_Area-CNX1PkZX.js",
-      "_AreaChart-zIAGHfq9.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Area-BMtmNf5N.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_AreaChart-52AfDswT.js",
+      "_format-4mz_39qM.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
   "lib/bar.js": {
-    "file": "assets/bar-DTYRqDZZ.js",
+    "file": "assets/bar-Due-bIyD.js",
     "name": "bar",
     "src": "lib/bar.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_format-BKlReDGV.js",
-      "_shared-CZ5c56Ri.js",
-      "_Bar-DUwUwQL0.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_BarChart-CBK_mcS4.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_YAxis-faDihpxi.js",
-      "_ReferenceLine-COEmvoQW.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_format-4mz_39qM.js",
+      "_shared-DrjoWqtZ.js",
+      "_Bar-DXzznK0t.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_BarChart-XMmZjp0i.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_YAxis-BbUZbsX_.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
   "lib/composed.js": {
-    "file": "assets/composed-CAZNGCHU.js",
+    "file": "assets/composed--uGLtzju.js",
     "name": "composed",
     "src": "lib/composed.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_YAxis-faDihpxi.js",
-      "_Bar-DUwUwQL0.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_omit-Bc_iph9B.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_omit-B6c4J6bf.js"
     ]
   },
   "lib/funnel.js": {
-    "file": "assets/funnel-ggzpp8m2.js",
+    "file": "assets/funnel-CZGQi2M6.js",
     "name": "funnel",
     "src": "lib/funnel.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_FunnelChart-BjpuyTt4.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_omit-Bc_iph9B.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_FunnelChart-B8hyxgM9.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_format-4mz_39qM.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_omit-B6c4J6bf.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
   "lib/line.js": {
-    "file": "assets/line-CByGuRY9.js",
+    "file": "assets/line-YM6h8-Pl.js",
     "name": "line",
     "src": "lib/line.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_LineChart-CYDDSv96.js",
-      "_YAxis-faDihpxi.js",
-      "_ReferenceLine-COEmvoQW.js",
-      "_Area-CNX1PkZX.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_LineChart-CrpjgHkw.js",
+      "_YAxis-BbUZbsX_.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_Area-BMtmNf5N.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
   "lib/pie.js": {
-    "file": "assets/pie-C1dJ2mvR.js",
+    "file": "assets/pie-BIwQYKv5.js",
     "name": "pie",
     "src": "lib/pie.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_composition-ZtA0pGb5.js",
-      "_shared-CZ5c56Ri.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_PieChart-oaJbIN7Z.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_PolarChart-a00Bdp4u.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_composition-BgGOLIBe.js",
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_PieChart-DPWZJx9Z.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_PolarChart-Cg6JcDLU.js"
     ]
   },
   "lib/radar.js": {
-    "file": "assets/radar-DKUOqEQq.js",
+    "file": "assets/radar-BZ3WWTAL.js",
     "name": "radar",
     "src": "lib/radar.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_RadarChart-BeJsZci6.js",
-      "_PolarAngleAxis-R3X8H8lA.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_Polygon-BWDWskZz.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_PolarChart-a00Bdp4u.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_RadarChart-DhDe73IJ.js",
+      "_PolarAngleAxis-qVcKO1Lw.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_Polygon-kUlJyLxg.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_PolarChart-Cg6JcDLU.js"
     ]
   },
   "lib/radial.js": {
-    "file": "assets/radial-BHjCqrRS.js",
+    "file": "assets/radial-CbCBLln1.js",
     "name": "radial",
     "src": "lib/radial.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_RadialBarChart-iFNArK7p.js",
-      "_PolarAngleAxis-R3X8H8lA.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_PolarChart-a00Bdp4u.js",
-      "_Dot-BnWsrwp_.js",
-      "_Polygon-BWDWskZz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_RadialBarChart-CNSsbLw4.js",
+      "_PolarAngleAxis-qVcKO1Lw.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_PolarChart-Cg6JcDLU.js",
+      "_Dot-C1Gc2BwT.js",
+      "_Polygon-kUlJyLxg.js"
     ]
   },
   "lib/scatter.js": {
-    "file": "assets/scatter-vwpDdp0S.js",
+    "file": "assets/scatter-CBQnxjWG.js",
     "name": "scatter",
     "src": "lib/scatter.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_ScatterChart-BnhpDdqO.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_YAxis-faDihpxi.js",
-      "_ZAxis-COZRUkqo.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_YAxis-BbUZbsX_.js",
+      "_ZAxis-gBYbFbfG.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js"
     ]
   },
   "lib/treemap.js": {
-    "file": "assets/treemap-B7AnBR8M.js",
+    "file": "assets/treemap-BOfvr3Tu.js",
     "name": "treemap",
     "src": "lib/treemap.js",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
-      "_shared-CZ5c56Ri.js",
-      "_Treemap-DVhjUq5k.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_Polygon-BWDWskZz.js",
-      "_omit-Bc_iph9B.js"
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shared-DrjoWqtZ.js",
+      "_Treemap-Bq6g52ZU.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_Polygon-kUlJyLxg.js",
+      "_omit-B6c4J6bf.js"
     ]
   },
   "src/BarWithTable.tsx": {
-    "file": "assets/BarWithTable-hXHzbZ_U.js",
+    "file": "assets/BarWithTable-CPPmkUs4.js",
     "name": "BarWithTable",
     "src": "src/BarWithTable.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "index.html",
+      "_CompositionRingCard-CA0V04gv.js",
       "lib/bar.js",
-      "_shared-CZ5c56Ri.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_Bar-DUwUwQL0.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_YAxis-faDihpxi.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_BarChart-CBK_mcS4.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ReferenceLine-COEmvoQW.js"
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_Bar-DXzznK0t.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_YAxis-BbUZbsX_.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_BarChart-XMmZjp0i.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ReferenceLine-Cl2qDbDD.js"
     ]
   },
   "src/Capabilities.tsx": {
-    "file": "assets/Capabilities-Ch4ePiMf.js",
+    "file": "assets/Capabilities-tpfhnEjK.js",
     "name": "Capabilities",
     "src": "src/Capabilities.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_ApiReference-D9PsfaSF.js",
+      "_catalog-Djbr9Rba.js",
       "index.html",
-      "_ApiReference-Uf39lai3.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js"
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_appearance-DOHfyesy.js"
     ]
   },
   "src/Cards.tsx": {
-    "file": "assets/Cards-h2mFeaYx.js",
+    "file": "assets/Cards-Blpz2712.js",
     "name": "Cards",
     "src": "src/Cards.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_kpi-BBkNRRD1.js",
+      "_demo-data-YduZNUAI.js",
       "index.html",
-      "_format-BKlReDGV.js",
-      "_BarChart-CBK_mcS4.js",
-      "_YAxis-faDihpxi.js",
-      "_Bar-DUwUwQL0.js",
-      "_AreaChart-zIAGHfq9.js",
-      "_Area-CNX1PkZX.js",
-      "_ScatterChart-BnhpDdqO.js",
-      "_ReferenceLine-COEmvoQW.js",
-      "_ReferenceDot-DqTrc6Mi.js",
+      "_format-4mz_39qM.js",
+      "_BarChart-XMmZjp0i.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_AreaChart-52AfDswT.js",
+      "_Area-BMtmNf5N.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ReferenceDot-kM7NWsbU.js",
       "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js"
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
     ],
     "css": [
       "assets/Cards-CiXeS9xv.css"
     ]
   },
   "src/NativeEditor.tsx": {
-    "file": "assets/NativeEditor-OUHUbo4J.js",
+    "file": "assets/NativeEditor-BzklgX5N.js",
     "name": "NativeEditor",
     "src": "src/NativeEditor.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
       "index.html",
-      "_ApiReference-Uf39lai3.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_RadarChart-BeJsZci6.js",
-      "_PolarAngleAxis-R3X8H8lA.js",
-      "_YAxis-faDihpxi.js",
-      "_Treemap-DVhjUq5k.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_ReferenceDot-DqTrc6Mi.js",
-      "_ReferenceLine-COEmvoQW.js",
-      "_ZAxis-COZRUkqo.js",
-      "_FunnelChart-BjpuyTt4.js",
-      "_RadialBarChart-iFNArK7p.js",
-      "_PieChart-oaJbIN7Z.js",
-      "_ScatterChart-BnhpDdqO.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_Bar-DUwUwQL0.js",
-      "_BarChart-CBK_mcS4.js",
-      "_Area-CNX1PkZX.js",
-      "_AreaChart-zIAGHfq9.js",
-      "_LineChart-CYDDSv96.js",
+      "_ApiReference-D9PsfaSF.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_RadarChart-DhDe73IJ.js",
+      "_PolarAngleAxis-qVcKO1Lw.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Treemap-Bq6g52ZU.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ReferenceDot-kM7NWsbU.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ZAxis-gBYbFbfG.js",
+      "_FunnelChart-B8hyxgM9.js",
+      "_RadialBarChart-CNSsbLw4.js",
+      "_PieChart-DPWZJx9Z.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_Bar-DXzznK0t.js",
+      "_BarChart-XMmZjp0i.js",
+      "_Area-BMtmNf5N.js",
+      "_AreaChart-52AfDswT.js",
+      "_LineChart-CrpjgHkw.js",
       "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_Polygon-BWDWskZz.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_PolarChart-a00Bdp4u.js",
-      "_omit-Bc_iph9B.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js"
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js",
+      "_Polygon-kUlJyLxg.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_PolarChart-Cg6JcDLU.js",
+      "_omit-B6c4J6bf.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js"
     ]
   },
   "src/Showcase.tsx": {
-    "file": "assets/Showcase-DdJKiNaZ.js",
+    "file": "assets/Showcase-D65q1wd5.js",
     "name": "Showcase",
     "src": "src/Showcase.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_catalog-Djbr9Rba.js",
+      "_KpiPreview-C_DUAtoe.js",
+      "_TrendPairCard-Ln1atrap.js",
+      "_demo-data-CMBV7UI4.js",
       "index.html",
-      "src/Cards.tsx",
-      "_line-GU2xGHcD.js",
-      "_area-BQ0wVuOB.js",
-      "_shares-BJvrHgGW.js",
-      "_focus-BH2X9vJj.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_BarChart-CBK_mcS4.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_YAxis-faDihpxi.js",
-      "_Bar-DUwUwQL0.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_AreaChart-zIAGHfq9.js",
-      "_Area-CNX1PkZX.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ScatterChart-BnhpDdqO.js",
-      "_ReferenceLine-COEmvoQW.js",
-      "_ReferenceDot-DqTrc6Mi.js",
+      "_focus-D1mJmXAD.js",
+      "_appearance-DOHfyesy.js",
+      "_demo-data-B3PsGmIr.js",
+      "_kpi-BBkNRRD1.js",
+      "_format-4mz_39qM.js",
+      "_BarChart-XMmZjp0i.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_AreaChart-52AfDswT.js",
+      "_Area-BMtmNf5N.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ReferenceDot-kM7NWsbU.js",
+      "_demo-data-YduZNUAI.js",
       "lib/line.js",
-      "_shared-CZ5c56Ri.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_LineChart-CYDDSv96.js",
+      "_shared-DrjoWqtZ.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_LineChart-CrpjgHkw.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
       "lib/area.js",
-      "_composition-ZtA0pGb5.js",
-      "_Treemap-DVhjUq5k.js",
-      "_Polygon-BWDWskZz.js",
+      "_focus-CqdQUknc.js",
       "lib/bar.js"
     ],
     "css": [
-      "assets/Showcase-CpYQVsU4.css"
+      "assets/Showcase-2GjbuTFV.css"
     ]
   },
   "src/Templates.tsx": {
-    "file": "assets/Templates-CYND4ljS.js",
+    "file": "assets/Templates-CgyJiS93.js",
     "name": "Templates",
     "src": "src/Templates.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_appearance-DOHfyesy.js",
       "index.html",
-      "src/Cards.tsx",
-      "_line-GU2xGHcD.js",
-      "_area-BQ0wVuOB.js",
-      "_shares-BJvrHgGW.js",
       "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_format-BKlReDGV.js",
-      "_BarChart-CBK_mcS4.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_YAxis-faDihpxi.js",
-      "_Bar-DUwUwQL0.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_AreaChart-zIAGHfq9.js",
-      "_Area-CNX1PkZX.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ScatterChart-BnhpDdqO.js",
-      "_ReferenceLine-COEmvoQW.js",
-      "_ReferenceDot-DqTrc6Mi.js",
-      "lib/line.js",
-      "_shared-CZ5c56Ri.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_LineChart-CYDDSv96.js",
+      "_catalog-Djbr9Rba.js"
+    ],
+    "dynamicImports": [
+      "src/trend/LineVariantPreview.tsx",
+      "src/period-plan/TemplatePeriodPlan.tsx",
+      "src/area/TemplateArea.tsx",
+      "src/composition/TemplateComposition.tsx",
+      "src/trend/TemplateTrendPair.tsx",
+      "src/kpi/TemplateKpis.tsx"
+    ]
+  },
+  "src/area/TemplateArea.tsx": {
+    "file": "assets/TemplateArea-CmIZ9mb-.js",
+    "name": "TemplateArea",
+    "src": "src/area/TemplateArea.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "index.html",
+      "_focus-D1mJmXAD.js",
+      "_appearance-DOHfyesy.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
       "lib/area.js",
-      "_composition-ZtA0pGb5.js",
-      "_Treemap-DVhjUq5k.js",
-      "_Polygon-BWDWskZz.js"
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_Area-BMtmNf5N.js",
+      "_AreaChart-52AfDswT.js"
+    ],
+    "css": [
+      "assets/area-Bd2WOpG1.css"
     ]
   },
   "src/area/main.tsx": {
-    "file": "assets/main-C-uRKJZr.js",
+    "file": "assets/main-Di5cdM-F.js",
     "name": "main",
     "src": "src/area/main.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_PlanTemplateDetails-vkw-H_Ua.js",
       "index.html",
-      "_area-BQ0wVuOB.js",
+      "_focus-D1mJmXAD.js",
+      "_appearance-DOHfyesy.js",
       "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
       "lib/area.js",
-      "_shared-CZ5c56Ri.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_YAxis-faDihpxi.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_Area-CNX1PkZX.js",
-      "_AreaChart-zIAGHfq9.js"
-    ]
-  },
-  "src/bars/main.tsx": {
-    "file": "assets/main-BJBmwJqN.js",
-    "name": "main",
-    "src": "src/bars/main.tsx",
-    "isDynamicEntry": true,
-    "imports": [
-      "index.html",
-      "lib/bar.js",
-      "_focus-BH2X9vJj.js",
-      "_format-BKlReDGV.js",
-      "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_shared-CZ5c56Ri.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_Bar-DUwUwQL0.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_YAxis-faDihpxi.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_BarChart-CBK_mcS4.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_ReferenceLine-COEmvoQW.js"
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_Area-BMtmNf5N.js",
+      "_AreaChart-52AfDswT.js"
     ],
     "css": [
-      "assets/main-CoGeUNKQ.css"
+      "assets/area-Bd2WOpG1.css"
     ]
   },
-  "src/line/main.tsx": {
-    "file": "assets/main-Cr1tqJ83.js",
-    "name": "main",
-    "src": "src/line/main.tsx",
+  "src/composition/CompositionDetails.tsx": {
+    "file": "assets/CompositionDetails-3TxsfnTo.js",
+    "name": "CompositionDetails",
+    "src": "src/composition/CompositionDetails.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_PlanTemplateDetails-vkw-H_Ua.js",
       "index.html",
-      "_line-GU2xGHcD.js",
       "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
+    ]
+  },
+  "src/composition/CompositionSharesCard.tsx": {
+    "file": "assets/CompositionSharesCard-CgOCuKBB.js",
+    "name": "CompositionSharesCard",
+    "src": "src/composition/CompositionSharesCard.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_format-4mz_39qM.js",
+      "_presentation-o4KwgaZc.js",
+      "_composition-BgGOLIBe.js",
+      "_shared-DrjoWqtZ.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_BarChart-XMmZjp0i.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_Treemap-Bq6g52ZU.js",
+      "_Polygon-kUlJyLxg.js"
+    ]
+  },
+  "src/composition/TemplateComposition.tsx": {
+    "file": "assets/TemplateComposition-Be9B-HpR.js",
+    "name": "TemplateComposition",
+    "src": "src/composition/TemplateComposition.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "index.html",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
+    ]
+  },
+  "src/focus-screen/TemplateFocus.tsx": {
+    "file": "assets/TemplateFocus-BoD2b1HK.js",
+    "name": "TemplateFocus",
+    "src": "src/focus-screen/TemplateFocus.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_demo-C-zRHzTF.js",
+      "_kpi-BBkNRRD1.js",
+      "_format-4mz_39qM.js",
+      "_BarChart-XMmZjp0i.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_AreaChart-52AfDswT.js",
+      "_Area-BMtmNf5N.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ReferenceDot-kM7NWsbU.js",
+      "_appearance-DOHfyesy.js",
+      "_line-BPBQnxjV.js",
       "lib/line.js",
-      "_shared-CZ5c56Ri.js",
-      "_format-BKlReDGV.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_ComposedChart-DeIhChkn.js",
-      "_ActivePoints-C1F9j0Ii.js",
-      "_Dot-BnWsrwp_.js",
-      "_YAxis-faDihpxi.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getRadiusAndStrokeWidthFromDot-Co8GOSPr.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_LineChart-CYDDSv96.js",
-      "_ReferenceLine-COEmvoQW.js",
-      "_Area-CNX1PkZX.js"
+      "_shared-DrjoWqtZ.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_LineChart-CrpjgHkw.js",
+      "_demo-data-CMBV7UI4.js",
+      "_focus-D1mJmXAD.js",
+      "lib/area.js",
+      "_demo-data-B3PsGmIr.js",
+      "_focus-CqdQUknc.js",
+      "lib/bar.js",
+      "_shares-Cs4bRNcr.js",
+      "_presentation-o4KwgaZc.js",
+      "_composition-BgGOLIBe.js",
+      "_Treemap-Bq6g52ZU.js",
+      "_Polygon-kUlJyLxg.js",
+      "src/composition/CompositionSharesCard.tsx",
+      "_TrendPairCard-Ln1atrap.js"
+    ],
+    "css": [
+      "assets/area-Bd2WOpG1.css"
+    ]
+  },
+  "src/kpi/KpiDetails.tsx": {
+    "file": "assets/KpiDetails-DfGQDqPt.js",
+    "name": "KpiDetails",
+    "src": "src/kpi/KpiDetails.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_PlanTemplateDetails-vkw-H_Ua.js",
+      "_KpiPreview-C_DUAtoe.js",
+      "index.html",
+      "_kpi-BBkNRRD1.js",
+      "_format-4mz_39qM.js",
+      "_BarChart-XMmZjp0i.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_AreaChart-52AfDswT.js",
+      "_Area-BMtmNf5N.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ReferenceDot-kM7NWsbU.js",
+      "_demo-data-YduZNUAI.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
+    ]
+  },
+  "src/kpi/TemplateKpis.tsx": {
+    "file": "assets/TemplateKpis-CN0Uhq23.js",
+    "name": "TemplateKpis",
+    "src": "src/kpi/TemplateKpis.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_KpiPreview-C_DUAtoe.js",
+      "index.html",
+      "_kpi-BBkNRRD1.js",
+      "_format-4mz_39qM.js",
+      "_BarChart-XMmZjp0i.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_AreaChart-52AfDswT.js",
+      "_Area-BMtmNf5N.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ScatterChart-CSbP7xtF.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_ReferenceDot-kM7NWsbU.js",
+      "_demo-data-YduZNUAI.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
+    ]
+  },
+  "src/period-plan/PeriodPlanDetails.tsx": {
+    "file": "assets/PeriodPlanDetails-BNsBDTUA.js",
+    "name": "PeriodPlanDetails",
+    "src": "src/period-plan/PeriodPlanDetails.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_PlanTemplateDetails-vkw-H_Ua.js",
+      "index.html",
+      "_appearance-DOHfyesy.js",
+      "_demo-data-B3PsGmIr.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_focus-CqdQUknc.js",
+      "lib/bar.js",
+      "_format-4mz_39qM.js",
+      "_shared-DrjoWqtZ.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_YAxis-BbUZbsX_.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_BarChart-XMmZjp0i.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_ReferenceLine-Cl2qDbDD.js"
+    ]
+  },
+  "src/period-plan/TemplatePeriodPlan.tsx": {
+    "file": "assets/TemplatePeriodPlan-yPPc4A2A.js",
+    "name": "TemplatePeriodPlan",
+    "src": "src/period-plan/TemplatePeriodPlan.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "index.html",
+      "_demo-data-B3PsGmIr.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js",
+      "_focus-CqdQUknc.js",
+      "lib/bar.js",
+      "_format-4mz_39qM.js",
+      "_shared-DrjoWqtZ.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_YAxis-BbUZbsX_.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_BarChart-XMmZjp0i.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_ReferenceLine-Cl2qDbDD.js"
     ]
   },
   "src/shares/main.tsx": {
-    "file": "assets/main-CwbRkBFt.js",
+    "file": "assets/main-B9nD6EWR.js",
     "name": "main",
     "src": "src/shares/main.tsx",
     "isDynamicEntry": true,
     "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_shares-Cs4bRNcr.js",
+      "_presentation-o4KwgaZc.js",
+      "_format-4mz_39qM.js",
+      "_composition-BgGOLIBe.js",
+      "_shared-DrjoWqtZ.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_BarChart-XMmZjp0i.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_YAxis-BbUZbsX_.js",
+      "_Bar-DXzznK0t.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_tooltipContext-BuZrBiaU.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getZIndexFromUnknown-U2OwA-dh.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_omit-B6c4J6bf.js",
+      "_Treemap-Bq6g52ZU.js",
+      "_Polygon-kUlJyLxg.js"
+    ]
+  },
+  "src/trend/LineVariantDetails.tsx": {
+    "file": "assets/LineVariantDetails-f9iurPt6.js",
+    "name": "LineVariantDetails",
+    "src": "src/trend/LineVariantDetails.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_appearance-DOHfyesy.js",
+      "_PlanTemplateDetails-vkw-H_Ua.js",
+      "src/trend/LineVariantPreview.tsx",
       "index.html",
-      "_shares-BJvrHgGW.js",
+      "_line-BPBQnxjV.js",
+      "lib/line.js",
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_LineChart-CrpjgHkw.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_Area-BMtmNf5N.js",
+      "_demo-data-CMBV7UI4.js",
       "_modulepreload-polyfill-B5Qt9EMX.js",
-      "_composition-ZtA0pGb5.js",
-      "_format-BKlReDGV.js",
-      "_shared-CZ5c56Ri.js",
-      "_RechartsWrapper-BQ93yWTp.js",
-      "_CartesianGrid-BkmRAyI9.js",
-      "_BarChart-CBK_mcS4.js",
-      "_CartesianChart-Cxj7aRUz.js",
-      "_CategoricalChart-CiPbw892.js",
-      "_YAxis-faDihpxi.js",
-      "_Bar-DUwUwQL0.js",
-      "_ActiveShapeUtils-C-O5kgOy.js",
-      "_tooltipContext-B4GqxlPV.js",
-      "_SetGraphicalItem-X0n6bP5H.js",
-      "_getZIndexFromUnknown-Dg2ntSer.js",
-      "_useEffectiveDataKey-DBwwR7XP.js",
-      "_omit-Bc_iph9B.js",
-      "_Treemap-DVhjUq5k.js",
-      "_Polygon-BWDWskZz.js"
+      "_catalog-Djbr9Rba.js"
+    ],
+    "css": [
+      "assets/LineVariantDetails-DshawLtJ.css"
+    ]
+  },
+  "src/trend/LineVariantPreview.tsx": {
+    "file": "assets/LineVariantPreview-zNV4-503.js",
+    "name": "LineVariantPreview",
+    "src": "src/trend/LineVariantPreview.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_line-BPBQnxjV.js",
+      "lib/line.js",
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_LineChart-CrpjgHkw.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_Area-BMtmNf5N.js",
+      "_appearance-DOHfyesy.js",
+      "_demo-data-CMBV7UI4.js"
+    ]
+  },
+  "src/trend/TemplateTrendPair.tsx": {
+    "file": "assets/TemplateTrendPair-D6MR0DuF.js",
+    "name": "TemplateTrendPair",
+    "src": "src/trend/TemplateTrendPair.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_TrendPairCard-Ln1atrap.js",
+      "_demo-data-CMBV7UI4.js",
+      "_sample-options-DTZ2yY_B.js",
+      "index.html",
+      "lib/line.js",
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_LineChart-CrpjgHkw.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_Area-BMtmNf5N.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
+    ]
+  },
+  "src/trend/TrendPairDetails.tsx": {
+    "file": "assets/TrendPairDetails-gVun9FQb.js",
+    "name": "TrendPairDetails",
+    "src": "src/trend/TrendPairDetails.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_CompositionRingCard-CA0V04gv.js",
+      "_PlanTemplateDetails-vkw-H_Ua.js",
+      "_TrendPairCard-Ln1atrap.js",
+      "_demo-data-CMBV7UI4.js",
+      "_sample-options-DTZ2yY_B.js",
+      "index.html",
+      "lib/line.js",
+      "_shared-DrjoWqtZ.js",
+      "_format-4mz_39qM.js",
+      "_RechartsWrapper-s0UDGM91.js",
+      "_CartesianGrid-CmzZhEcO.js",
+      "_CategoricalChart-PYnaUCJ4.js",
+      "_ComposedChart-ErdWHOk7.js",
+      "_ActivePoints-Bd4rfzKP.js",
+      "_Dot-C1Gc2BwT.js",
+      "_YAxis-BbUZbsX_.js",
+      "_SetGraphicalItem-BGz1EkGG.js",
+      "_getRadiusAndStrokeWidthFromDot-C6eR0Dj4.js",
+      "_ActiveShapeUtils-Bi6NSPty.js",
+      "_useEffectiveDataKey-C9fBcB7W.js",
+      "_CartesianChart-jzEKr5lF.js",
+      "_LineChart-CrpjgHkw.js",
+      "_ReferenceLine-Cl2qDbDD.js",
+      "_Area-BMtmNf5N.js",
+      "_modulepreload-polyfill-B5Qt9EMX.js",
+      "_catalog-Djbr9Rba.js",
+      "_appearance-DOHfyesy.js"
     ]
   }
 }
